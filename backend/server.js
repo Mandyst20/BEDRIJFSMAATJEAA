@@ -10,6 +10,7 @@ const subscriptionRoutes = require('./routes/subscriptions');
 const newsletterRoutes = require('./routes/newsletter');
 const contactRoutes = require('./routes/contact');
 const analyticsRoutes = require('./routes/analytics');
+const outreachRoutes = require('./routes/outreach');
 
 const app = express();
 
@@ -24,6 +25,7 @@ app.use('/api/subscriptions', subscriptionRoutes);
 app.use('/api/newsletter', newsletterRoutes);
 app.use('/api/contact', contactRoutes);
 app.use('/api/analytics', analyticsRoutes);
+app.use('/api/outreach', outreachRoutes);
 
 app.get('/', (_req, res) => {
   res.json({ success: true, message: 'Bedrijfsmaatje API actief' });

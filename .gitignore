@@ -1,2 +1,14 @@
 node_modules/
 backend/node_modules/
+
+# Outreach Agent - gevoelige data
+backend/data/leads.json
+backend/data/meta.json
+backend/*.env
+backend/.env
+.env
+*.env.local
+
+# Google Service Account sleutels
+backend/service-account*.json
+*service-account*.json
